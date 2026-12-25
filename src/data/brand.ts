@@ -14,6 +14,8 @@ export const BRAND = {
   emailHref: 'mailto:phatgia210406@gmail.com',
   facebookUrl: 'https://www.facebook.com/share/1Fe2fcXYem/?mibextid=wwXIfr',
   linkedinUrl: 'https://www.linkedin.com/in/gia-ph%C3%A1t-212229449/',
+  githubUrl: 'https://github.com/GiaPhat2104',
+  activeSince: '2025 – nay',
   locationVi: 'TP. Hồ Chí Minh, Việt Nam',
   locationEn: 'Ho Chi Minh City, Vietnam',
   stats: {

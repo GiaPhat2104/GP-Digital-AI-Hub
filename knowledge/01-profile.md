@@ -4,19 +4,20 @@
 - **Họ và tên:** Nguyễn Phan Gia Phát
 - **Thương hiệu:** GP DIGITAL
 - **Slogan:** Build • Code • Innovate
-- **Vai trò:** Founder, Full Stack Developer & AI Solutions Builder
+- **Vai trò:** Founder, Full Stack Developer & AI Solutions Builder (2025 – nay)
 - **Khu vực hoạt động:** TP. Hồ Chí Minh, Việt Nam (múi giờ UTC+7 / GMT+7)
 - **Ngôn ngữ hỗ trợ:** Tiếng Việt (chính), English
 - **Trạng thái:** Sẵn sàng nhận dự án mới, tư vấn nhanh 1-1 qua Zalo & Email
 
 ## Số liệu thực chiến
-- **1+** năm kinh nghiệm phát triển website, ứng dụng web Full Stack và giải pháp AI thực tế
+- **Thời gian hoạt động:** 2025 – nay (**1+** năm kinh nghiệm phát triển website, ứng dụng web Full Stack và giải pháp AI thực tế)
 - **3+** dự án hoàn thành từ thiết kế UI/UX, lập trình đến triển khai production
 - **5+** khách hàng & đối tác đã đồng hành và tin tưởng
 
 ## Thông tin liên hệ chính thức
 - **Hotline / Zalo:** 0915 478 788 (link Zalo trực tiếp: https://zalo.me/0915478788)
 - **Email:** phatgia210406@gmail.com
+- **GitHub:** https://github.com/GiaPhat2104
 - **Facebook:** https://www.facebook.com/share/1Fe2fcXYem/?mibextid=wwXIfr
 - **LinkedIn:** https://www.linkedin.com/in/gia-ph%C3%A1t-212229449/
 

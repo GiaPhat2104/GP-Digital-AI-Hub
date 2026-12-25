@@ -251,6 +251,15 @@ function SidebarBody({
                 <span>Email</span>
               </a>
             </div>
+            <a
+              href={BRAND.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center justify-between rounded-lg border border-white/[0.06] bg-white/[0.02] px-2.5 py-1.5 text-[11px] text-slate-400 transition hover:border-[#00f0ff]/35 hover:text-[#00f0ff]"
+            >
+              <span className="font-mono">github.com/GiaPhat2104</span>
+              <span className="text-[10px] text-slate-500">{BRAND.activeSince}</span>
+            </a>
           </div>
         ) : (
           <div className="flex flex-col items-center gap-1.5">
